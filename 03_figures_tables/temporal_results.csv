@@ -1,0 +1,2 @@
+model_type,algorithm,feature_set,time_method,n_features,test_accuracy,test_f1_macro,test_f1_weighted,model_path
+temporal_2a,rf,f4,severity,88,0.9986876640419947,0.9881869542886492,0.9986789016550127,models/rf_f4_temporal_severity.pkl
